@@ -238,7 +238,7 @@ class _SabiHomePageState extends State<SabiHomePage> {
           : ListView.separated(
               padding: const EdgeInsets.fromLTRB(16, 12, 16, 120),
               itemCount: notes.length,
-              separatorBuilder: (_, __) => const SizedBox(height: 12),
+              separatorBuilder: (context, index) => const SizedBox(height: 12),
               itemBuilder: (context, index) {
                 final note = notes[index];
                 return NoteCard(
@@ -615,7 +615,7 @@ class _SearchPageState extends State<SearchPage> {
             Expanded(
               child: ListView.separated(
                 itemCount: filtered.length,
-                separatorBuilder: (_, __) => const Divider(height: 1),
+                separatorBuilder: (context, index) => const Divider(height: 1),
                 itemBuilder: (context, index) {
                   final note = filtered[index];
                   return ListTile(
@@ -703,7 +703,7 @@ class _SettingsPageState extends State<SettingsPage> {
           ),
           const SizedBox(height: 8),
           DropdownButtonFormField<String>(
-            value: _language,
+            initialValue: _language,
             decoration: const InputDecoration(
               labelText: 'Language',
               border: OutlineInputBorder(),
