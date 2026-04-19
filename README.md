@@ -83,6 +83,16 @@ flutter devices
 
 flutter run -d <device-id>
 
+If Flutter is not in PATH yet on your machine, use the local helper script:
+
+1. List devices
+
+.\run_flutter.ps1 devices
+
+2. Run app on phone
+
+.\run_flutter.ps1 run -d <device-id>
+
 ## Test on Android Phone
 
 1. On your phone:
